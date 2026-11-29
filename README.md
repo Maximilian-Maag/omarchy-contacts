@@ -83,6 +83,18 @@ make test      # policy -> unit -> regression -> integration -> e2e -> shell -> 
 make check     # policy + unit + regression
 ```
 
+## Uninstall
+
+```bash
+bash install.sh --uninstall
+omarchy plugin remove Maximilian-Maag.contacts
+```
+
+`--uninstall` removes the CLI symlink (`OMARCHY_CONTACTS_BIN`, `/usr/local/bin` by
+default), the `contacts-bindings.lua` fragment and the `require` line it added to
+`hyprland.lua`. It leaves the plugin checkout in place; `omarchy plugin remove`
+deletes that.
+
 ## Licence
 
 MIT.
